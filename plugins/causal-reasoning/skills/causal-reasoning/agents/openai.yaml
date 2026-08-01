@@ -1,0 +1,4 @@
+interface:
+  display_name: "Causal Reasoning"
+  short_description: "Test causal claims with evidence and alternatives"
+  default_prompt: "Use $causal-reasoning to test this causal claim, compare credible alternatives, and state what the evidence can actually support."

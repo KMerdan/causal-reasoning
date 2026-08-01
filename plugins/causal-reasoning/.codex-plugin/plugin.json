@@ -1,0 +1,39 @@
+{
+  "name": "causal-reasoning",
+  "version": "1.0.0",
+  "description": "Test causal claims and root-cause hypotheses with explicit models, disconfirming evidence, calibrated conclusions, and a machine-checkable evidence ledger.",
+  "author": {
+    "name": "Dr. Merdan Bay",
+    "url": "https://github.com/KMerdan"
+  },
+  "homepage": "https://github.com/KMerdan/causal-reasoning",
+  "repository": "https://github.com/KMerdan/causal-reasoning",
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "causal-inference",
+    "causal-reasoning",
+    "evidence",
+    "root-cause-analysis",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Causal Reasoning",
+    "shortDescription": "Test causal claims with evidence and rival models.",
+    "longDescription": "Frame a falsifiable causal question, build the smallest useful model, research its load-bearing arrows, test credible rivals, separate causal identification from evidence confidence, and produce a calibrated conclusion with a trust audit.",
+    "developerName": "Dr. Merdan Bay",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Reasoning",
+      "Analysis"
+    ],
+    "websiteURL": "https://github.com/KMerdan/causal-reasoning",
+    "defaultPrompt": [
+      "Test whether X causes Y and show the strongest rival explanation.",
+      "Investigate this root-cause hypothesis using disconfirming evidence.",
+      "Audit this causal thesis and identify what would change the conclusion."
+    ]
+  }
+}

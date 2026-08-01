@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0",
+  "question": {
+    "causal_question": "",
+    "decision": "",
+    "exposure": "",
+    "outcome": "",
+    "population": "",
+    "time_window": "",
+    "mode": "standard"
+  },
+  "sources": [
+    {
+      "id": "",
+      "title": "",
+      "url": "",
+      "publication_date": "",
+      "data_or_event_date": "",
+      "accessed_at": "",
+      "source_type": "",
+      "language": "",
+      "provenance_cluster": "",
+      "notes": ""
+    }
+  ],
+  "arrows": [
+    {
+      "id": "",
+      "from": "",
+      "to": "",
+      "mechanism": "",
+      "role": "load-bearing",
+      "claim_type": "causal",
+      "prior": "",
+      "status": "hypothesis",
+      "causal_rung": "not-identified",
+      "confidence": "very-low",
+      "estimand": "",
+      "population": "",
+      "time_window": "",
+      "effect": "",
+      "uncertainty": "",
+      "design": "",
+      "identification_strategy": "",
+      "assumptions": [],
+      "threats": {
+        "confounding": "",
+        "selection": "",
+        "measurement": "",
+        "reverse_causality": "",
+        "interference": ""
+      },
+      "source_ids": [],
+      "disconfirming_source_ids": [],
+      "next_evidence": ""
+    }
+  ],
+  "rivals": [
+    {
+      "id": "",
+      "description": "",
+      "status": "open",
+      "reason": "",
+      "source_ids": []
+    }
+  ],
+  "conclusion": {
+    "statement": "",
+    "confidence": "unresolved",
+    "binding_constraints": [],
+    "what_would_change_mind": []
+  }
+}
